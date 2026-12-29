@@ -39,7 +39,7 @@ São **23:59 do dia 31 de dezembro** e o deploy precisa subir antes da virada. V
 
 ## ▶️ Como jogar
 
-🎮 **Jogue agora:** https://SEU-USUARIO.github.io/deploy-de-reveillon/
+🎮 **Jogue agora:** https://RayPereiraP.github.io/deploy-de-reveillon/
 
 Ou rode na sua máquina: baixe o projeto e dê dois cliques no `index.html`. Não precisa instalar nada.
 
