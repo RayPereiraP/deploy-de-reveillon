@@ -1,0 +1,11 @@
+{
+  "name": "deploy-de-reveillon",
+  "version": "1.0.0",
+  "description": "Joguinho de fim de ano para devs, em JavaScript puro. Por Rayane Pereira.",
+  "author": "Rayane Pereira",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}

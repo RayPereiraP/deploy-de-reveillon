@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="description" content="Deploy de Réveillon: um joguinho de fim de ano para devs. Feito por Rayane Pereira." />
+  <meta name="author" content="Rayane Pereira" />
+  <meta name="theme-color" content="#1B1452" />
+  <title>Deploy de Réveillon</title>
+  <meta name="claude:search" content="Jogo arcade de fim de ano para desenvolvedores: o relógio marca 23:59 e o jogador move um notebook para pegar cafés, features e estrelas que caem do céu, desviando de bugs e incêndios em produção até a meia-noite. Cenário noturno com prédios, lua, contagem regressiva e fogos de artifício na virada. Parecido com jogos de pegar itens que caem, com combo, power-ups e recorde." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎆</text></svg>" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="hud">
+      <div class="hud-left">
+        <span class="hud-label">pontos</span>
+        <strong id="hud-score">0</strong>
+        <span id="hud-combo" class="combo"></span>
+      </div>
+      <div class="hud-center">
+        <strong id="hud-clock" class="clock">23:59:00</strong>
+        <span id="hud-powers" class="powers"></span>
+      </div>
+      <div class="hud-right">
+        <span id="hud-lives">❤️❤️❤️</span>
+        <div class="hud-buttons">
+          <button id="btn-pause" class="icon-btn" aria-label="Pausar">⏸️</button>
+          <button id="btn-mute" class="icon-btn" aria-label="Som">🔊</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="stage">
+      <canvas id="game" aria-label="Área do jogo"></canvas>
+
+      <div id="overlay" class="overlay">
+        <section id="screen-menu" class="card">
+          <p class="eyebrow">31 de dezembro · 23:59</p>
+          <h1><span class="grad">Deploy de Réveillon</span> 🎆</h1>
+          <p>Falta <strong>1 minuto</strong> para a virada e o deploy precisa subir. Sobreviva até a meia-noite!</p>
+          <ul class="legend">
+            <li><span>☕ 🚀 ⭐</span> pegue para ganhar pontos e combo</li>
+            <li><span>🐛 🔥</span> desvie: cada um custa uma vida</li>
+            <li><span>🛡️</span> code review: escudo contra bugs</li>
+            <li><span>💾</span> commit em dobro: pontos x2</li>
+          </ul>
+          <p class="controls">⬅️ ➡️ ou A / D no teclado · arraste o dedo no celular · P pausa</p>
+          <button id="btn-start" class="btn primary">Começar o deploy 🚀</button>
+          <p class="best">Seu recorde: <strong id="best-score">0</strong></p>
+        </section>
+
+        <section id="screen-pause" class="card hidden">
+          <h2>⏸️ Pausado</h2>
+          <p>O relógio parou. A produção, não.</p>
+          <button id="btn-resume" class="btn primary">Continuar</button>
+        </section>
+
+        <section id="screen-end" class="card hidden">
+          <h2 id="end-title">🎆 Feliz Ano Novo!</h2>
+          <p id="end-subtitle"></p>
+          <p id="end-rank" class="rank"></p>
+          <p class="final-score"><strong id="end-score">0</strong> pontos</p>
+          <p id="end-bonus" class="muted"></p>
+          <p id="end-record" class="record hidden">🏆 Novo recorde!</p>
+          <ul id="end-stats" class="stats"></ul>
+          <div class="actions">
+            <button id="btn-restart" class="btn primary">Jogar de novo</button>
+            <button id="btn-share" class="btn">📋 Copiar resultado</button>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <footer class="footer">Feito com JavaScript puro por <strong>Rayane Pereira</strong> · Feliz Ano Novo! 🥂</footer>
+  </main>
+
+  <script src="js/logic.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/fireworks.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
