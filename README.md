@@ -37,16 +37,11 @@ São **23:59 do dia 31 de dezembro** e o deploy precisa subir antes da virada. V
 
 ---
 
-## ▶️ Como rodar
+## ▶️ Como jogar
 
-Não precisa instalar nada: **dê dois cliques no `index.html`** e o jogo abre no navegador.
+🎮 **Jogue agora:** https://SEU-USUARIO.github.io/deploy-de-reveillon/
 
-### Publicar de graça no GitHub Pages
-
-1. Suba o projeto em um repositório no GitHub.
-2. Vá em **Settings → Pages**.
-3. Em **Branch**, escolha `main` e a pasta `/ (root)`, e clique em **Save**.
-4. Em alguns minutos o jogo fica no ar em `https://SEU-USUARIO.github.io/deploy-de-reveillon/`.
+Ou rode na sua máquina: baixe o projeto e dê dois cliques no `index.html`. Não precisa instalar nada.
 
 ---
 
